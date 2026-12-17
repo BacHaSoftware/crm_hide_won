@@ -4,7 +4,7 @@
 
 {
     'name': 'Opportunity Visibility Control',
-    'version': '19.0.1.0',
+    'version': '20.0.1.0.0',
     'category': 'Sales/CRM',
     'sequence': -115,
     'summary': 'Module allows hide won lead/opportunities by optional.',
